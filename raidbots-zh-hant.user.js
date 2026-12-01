@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Raidbots Traditional Chinese + Wowhead Patch
 // @namespace    https://www.raidbots.com/
-// @version      1.9.9
+// @version      1.9.10
 // @description  Translate Raidbots UI to Traditional Chinese and patch Wowhead links/tooltips for dynamic SPA pages.
 // @author       mcc
 // @match        https://www.raidbots.com/*
@@ -344,6 +344,11 @@
     'SimC Git Hash': 'SimC Git 雜湊',
     'Raw Files': '原始檔案',
     'Report disabled for large simulation': '大型模擬已停用報告',
+    // 報告過期或網址錯誤時的頁面
+    'Simulation not found': '找不到這份模擬',
+    'Possible reasons for this message:': '可能的原因：',
+    'Invalid URL': '網址無效',
+    'Old sim has been removed': '舊的模擬已被移除',
     'Share Report URL': '分享報告連結',
     'Support / Help': '支援 / 說明',
     Developers: '開發者',
