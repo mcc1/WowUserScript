@@ -23,6 +23,7 @@
 | `libs/keystoneloot-tw.js` | **site-specific dictionary** — KeystoneLoot 自有 UI 字串 |
 | `docs/keystoneloot-translation-prep.md` | KeystoneLoot 瀏覽器掃描、共用邊界與待驗證項目 |
 | `wowhead-dual-language-title.user.js` | Wowhead 雙語標題 + 中英跨語搜尋（獨立，不使用 helper） |
+| `wowhead-tooltip-zh-hant.user.js` | 第三方網站的 Wowhead 提示繁中化, 可從腳本選單翻譯文章連結的遊戲名稱, 以及啟用測試服的正式服繁中資料 (獨立, 不使用 helper) |
 
 ## 遊戲資料譯名 — 本專案最重要的一條規則
 
